@@ -35,4 +35,18 @@
 
 ![Вывести сведения о самом молодом человеке](https://github.com/user-attachments/assets/ddd248ce-2a0c-4d0c-98db-c05dad3f182f)
 
+Описывает классы базы данных
 
+![Types](https://github.com/user-attachments/assets/c09abfd2-554f-4228-ac00-3762b9b15d5e)
+
+Описывет последовательность требуемую для выбора цели
+
+![Entering](https://github.com/user-attachments/assets/5dada2cd-5cc5-4f81-8fc2-0076e1ae137b)
+
+Описывет путь вывода самого молодого человека
+
+![GetHighestHuman](https://github.com/user-attachments/assets/469851d8-dfd3-44a5-88ae-093f98322bf7)
+
+Диаграмма пакетов
+
+![Package Diagram](https://github.com/user-attachments/assets/04ad7363-8689-450f-8b5d-efc43aa95dff)
