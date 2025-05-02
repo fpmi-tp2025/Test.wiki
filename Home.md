@@ -1,0 +1,1 @@
+Create UML diagram for an app, create testing workflow for app and make wiki
