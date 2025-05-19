@@ -54,7 +54,7 @@ Create UML diagram for an app, create testing workflow for app and make wiki
 ![Package Diagram](https://github.com/user-attachments/assets/04ad7363-8689-450f-8b5d-efc43aa95dff)
 
 # Антон
-**сценарий для варианта использования “Вывод данных о животных”**
+**Сценарий для варианта использования “Вывод данных о животных”**
 
 **Краткое описание:** Описание вывода животных, доступных для определённого зоопарка.  
 **Область действия:** приложение как “закрытая система”.  
@@ -86,17 +86,24 @@ Create UML diagram for an app, create testing workflow for app and make wiki
 
 Диаграмма варианта использования "Вывод информации о животных":
 ![image](https://github.com/user-attachments/assets/911c1ffc-8e47-4e22-88e5-d51f3bd96c68)
+
 Диаграмма деятельности “Авторизация в приложении”:
 ![image](https://github.com/user-attachments/assets/0cb455a1-532f-47bb-a1ab-35729f81af3a)
+
 UML-диаграмма деятельности “CRUD данных о зоопарках”:
 ![image](https://github.com/user-attachments/assets/b0e75dc5-0a81-4218-a29b-feb78a9fbca4)
+
 Диаграмма классов для варианта использования “Войти в приложение”:
 ![image](https://github.com/user-attachments/assets/45df30cb-bf22-4af7-9b71-71a315936e5b)
+
 Диаграмма классов для варианта использования “CRUD о зоопарках”:
 ![image](https://github.com/user-attachments/assets/a53823d1-cc93-4301-a428-6f20ef0efc6c)
+
 Диаграмма последовательности “Войти в приложение”:
 ![image](https://github.com/user-attachments/assets/b609e84a-b92e-40a5-828a-b2adea8fb0aa)
+
 Диаграмма последовательности CRUD о зоопарке:
 ![image](https://github.com/user-attachments/assets/a415073a-3f17-4620-8da2-1c45749c7314)
+
 Диаграмма компонентов
 ![image](https://github.com/user-attachments/assets/8ff7140a-3f95-4d79-9c6a-13a49f8a6ffe)
