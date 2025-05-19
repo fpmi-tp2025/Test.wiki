@@ -106,4 +106,5 @@ UML-диаграмма деятельности “CRUD данных о зооп
 ![image](https://github.com/user-attachments/assets/a415073a-3f17-4620-8da2-1c45749c7314)
 
 Диаграмма компонентов
+
 ![image](https://github.com/user-attachments/assets/8ff7140a-3f95-4d79-9c6a-13a49f8a6ffe)
